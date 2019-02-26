@@ -1,6 +1,6 @@
-![Снежок-прыгун](https://ru.wikipedia.org/wiki/SuperTux#/media/File:Bouncing_Snowball.png)
-![Рыбка](https://ru.wikipedia.org/wiki/SuperTux#/media/File:Fish.png)
-![Снежок-пилот](https://ru.wikipedia.org/wiki/SuperTux#/media/File:Flying_Snowball.png)
-![Прыгун](https://ru.wikipedia.org/wiki/SuperTux#/media/File:Jumpy.png)
+![Снежок-прыгун](https://upload.wikimedia.org/wikipedia/commons/d/d3/Bouncing_Snowball.png)
+![Рыбка](https://upload.wikimedia.org/wikipedia/commons/d/d3/Fish.png)
+![Снежок-пилот](https://upload.wikimedia.org/wikipedia/commons/d/d3/Flying_Snowball.png)
+![Прыгун](https://upload.wikimedia.org/wikipedia/commons/d/d3/Jumpy.png)
 
 
